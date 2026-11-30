@@ -1,0 +1,2 @@
+.topbar { position: sticky; top: 0; z-index: 10; background: white; }
+.badge { position: absolute; inset-block-start: .5rem; inset-inline-end: .5rem; }

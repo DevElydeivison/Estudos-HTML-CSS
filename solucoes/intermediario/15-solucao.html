@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout editorial — Solução</title>
+  <style>body{font-family:system-ui,sans-serif;line-height:1.6;margin:0;padding:2rem;max-width:70rem;margin-inline:auto}*,*::before,*::after{box-sizing:border-box}:focus-visible{outline:3px solid #2563eb;outline-offset:3px}</style>
+</head>
+<body>
+<!-- Solução de referência: compare com sua própria implementação. -->
+<style>.page{display:grid;gap:1rem;grid-template-areas:"head" "main" "aside" "foot"}@media(min-width:50rem){.page{grid-template-columns:3fr 1fr;grid-template-areas:"head head" "main aside" "foot foot"}}header{grid-area:head}main{grid-area:main}aside{grid-area:aside}footer{grid-area:foot}</style><div class="page"><header>Topo</header><main>Artigo</main><aside>Extras</aside><footer>Rodapé</footer></div>
+</body>
+</html>

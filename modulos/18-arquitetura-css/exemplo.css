@@ -1,0 +1,4 @@
+:root { --radius-card: 1rem; }
+.product-card { border-radius: var(--radius-card); }
+.product-card__title { font-weight: 700; }
+.product-card--featured { border: 2px solid currentColor; }

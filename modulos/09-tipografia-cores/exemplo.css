@@ -1,0 +1,3 @@
+:root { --ink: #172033; --accent: #075985; --space: 1rem; }
+body { color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: .2em; }

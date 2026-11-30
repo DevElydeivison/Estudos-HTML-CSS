@@ -1,0 +1,3 @@
+@layer base, components;
+@layer base { body { font-family: system-ui; } }
+@layer components { .panel { container-type: inline-size; } @container (min-width: 32rem) { .panel__content { display: grid; grid-template-columns: 1fr 2fr; } } }
